@@ -62,3 +62,24 @@ verified before they enter a submission's bibliography.
 | 2610.13928 | AI Models Can Provably Hide Arbitrary Capabilities | OK |
 | 2611.07071 | Shaping &amp; Monitoring Models through their Internal Representations | OK |
 | 2602.14111 | Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines? | OK |
+
+## Verified 2026-12-03 (evaluation science recon)
+
+| arXiv ID | Title (as returned by arxiv.org) | Status |
+|---|---|---|
+| 2601.18076 | Comparison requires valid measurement: Rethinking attack success rate comparisons in AI red teaming | OK |
+| 2612.00254 | What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses | OK |
+| 2611.34934 | Attack Policy Selection can Mislead Monitor Evaluators | OK |
+| 2608.11323 | Deployment Decision Reliability: A Generalizability-Theory Framework for Sizing Long-Horizon Agent Evaluations | OK |
+| 2610.12466 | On the estimation and validity of AI time horizons---a statistical look at the METR plot | OK |
+| 2611.09945 | A Model Organism for Studying Unverbalized Evaluation Awareness | OK |
+| 2605.05835 | Evaluation Awareness in Language Models Has Limited Effect on Behaviour | OK |
+| 2605.28591 | Models That Know How Evaluations Are Designed Score Safer | OK |
+| 2405.19550 | Stress-Testing Capability Elicitation With Password-Locked Models | OK |
+| 2411.03336 | Towards evaluations-based safety cases for AI scheming | OK |
+| 2605.08192 | NeurIPS Should Require Reproducibility Standards for Frontier AI Safety Claims | OK |
+| 2610.00651 | Agent Evaluation Reliability: More Tasks Won't (Always) Fix An Agent Leaderboard | OK |
+
+**Running total: 41 IDs verified, 0 fabrications found.** The four recon
+agents did not hallucinate citations. Remaining ~110 cited IDs are still
+unverified and must be checked before entering any bibliography.
