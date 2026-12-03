@@ -27,3 +27,22 @@ IDs. Nothing gets built on an unverified citation. Verification = fetching
 - IEEE S&P 2027 acceptances are self-reported in arXiv comments only.
 - Free-tier API quotas cited in the recon predate mid-2026. **Must be re-measured
   before any call budget is committed.**
+
+## Verified 2026-12-03 (AI control recon)
+
+| arXiv ID | Title (as returned by arxiv.org) | Status |
+|---|---|---|
+| 2611.21832 | Auditors Struggle to Catch Sabotage In End-to-End Transcripts of AI Safety Research | OK |
+| 2409.07985 | Games for AI Control: Models of Safety Evaluations of AI Deployment Protocols | OK |
+| 2602.20628 | When can we trust untrusted monitoring? A safety case sketch across collusion strategies | OK |
+| 2607.06596 | Calibration-Family Overfit: Why Trusted Sabotage Monitors Don't Transfer Across Lineages | OK |
+| 2610.29178 | Correlated Failures of AI Approval Monitors | OK |
+| 2603.04582 | Self-Attribution Bias: When AI Monitors Go Easy on Themselves | OK |
+| 2604.03968 | TraceGuard: Structured Multi-Dimensional Monitoring as a Collusion-Resistant Control Protocol | OK |
+| 2606.11998 | Bootstrapped Monitoring: Leveraging Transparent Reasoning to Oversee Stronger AI Agents | OK |
+| 2609.28900 | Codetta: High-Capacity, Keyless, and Undetectable Multi-Agent Collusion | OK |
+| 2610.31593 | Simulated Control Evals | OK |
+
+Sampling note: 18 of ~86 cited IDs across two reports have been checked, chosen
+as the ones the candidate topics actually depend on. Remaining IDs must be
+verified before they enter a submission's bibliography.
