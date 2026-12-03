@@ -46,3 +46,19 @@ IDs. Nothing gets built on an unverified citation. Verification = fetching
 Sampling note: 18 of ~86 cited IDs across two reports have been checked, chosen
 as the ones the candidate topics actually depend on. Remaining IDs must be
 verified before they enter a submission's bibliography.
+
+## Verified 2026-12-03 (interpretability recon)
+
+| arXiv ID | Title (as returned by arxiv.org) | Status |
+|---|---|---|
+| 2610.22655 | Is a Linear Probe Evidence of a Linear Representation? | OK |
+| 2609.24821 | The Answer-Basin Representation Hypothesis: We Are Not Probing or Steering Concepts | OK |
+| 2602.15515 | The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes | OK |
+| 2611.38551 | Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes | OK |
+| 2610.30727 | Faithful Latent Harm Monitors Work No Better Than the Models Own Behaviour at a Matched False Alarm Rate | OK |
+| 2608.24335 | SteerCheck: Attribution Specificity and Alignment Leakage in Activation-Steering Audits | OK |
+| 2502.03407 | Detecting Strategic Deception Using Linear Probes | OK |
+| 2412.09565 | Obfuscated Activations Bypass LLM Latent-Space Defenses | OK |
+| 2610.13928 | AI Models Can Provably Hide Arbitrary Capabilities | OK |
+| 2611.07071 | Shaping &amp; Monitoring Models through their Internal Representations | OK |
+| 2602.14111 | Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines? | OK |
